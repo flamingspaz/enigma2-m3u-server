@@ -1,0 +1,8 @@
+<screen position="center,center" size="600,400">
+	<widget name="config" position="10,10" size="580,285" scrollbarMode="showOnDemand" />
+	<widget name="status" position="10,300" size="580,30" font="Regular;18" zPosition="1" valign="center" />
+	<widget name="button_red" pixmap="skin_default/buttons/red.png" position="0,360" size="140,40" alphatest="on" />
+	<widget name="button_green" pixmap="skin_default/buttons/green.png" position="150,360" size="140,40" alphatest="on" />
+	<widget name="key_red" position="0,360" zPosition="1" size="140,40" font="Regular;20" halign="center" valign="center" backgroundColor="#9f1313" transparent="1" />
+	<widget name="key_green" position="150,360" zPosition="1" size="140,40" font="Regular;20" halign="center" valign="center" backgroundColor="#1f771f" transparent="1" />
+</screen>
